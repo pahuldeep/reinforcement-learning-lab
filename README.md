@@ -14,7 +14,7 @@ Ensure you have dependencies installed. You can download it from source sites.
 
 1. Clone this repository:
     ```sh
-    git clone https://github.com/pahuldeep/Reinforcement-Learning.git
+    git clone https://github.com/pahuldeep/reinforcement-learning-lab.git
     cd Reinforcement-Learning
     ```
 

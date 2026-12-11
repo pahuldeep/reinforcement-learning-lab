@@ -15,7 +15,7 @@ Ensure you have dependencies installed. You can download it from source sites.
 1. Clone this repository:
     ```sh
     git clone https://github.com/pahuldeep/reinforcement-learning-lab.git
-    cd Reinforcement-Learning
+    cd reinforcement-learning-lab
     ```
 
 2. Create a virtual environment and activate it:

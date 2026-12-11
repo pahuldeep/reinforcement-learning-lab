@@ -63,4 +63,4 @@ env.close()
 
 ## Current Work
 
-Currently, this repository is under active development. Stay tuned for updates on additional environments and advanced RL algorithms.
+Currently, this repository is not into active development. Stay tuned for updates on additional environments and advanced RL algorithms.
